@@ -140,14 +140,6 @@ This package is part of the AlgoVoi open-source package suite. All packages shar
 
 Full package suite documentation: [docs.algovoi.co.uk/package-suite](https://docs.algovoi.co.uk/package-suite)
 
-## Related
-
-- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate) — receipt builder + JCS canonicalisation
-- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier) — audit bundle verifier
-- [Agent Trust Bench](https://agent-trust-bench.algovoi.co.uk/) — Phase 8 receipt/substrate-integrity profiles
-- [AlgoVoi platform](https://api.algovoi.co.uk) — live gateway
-- [Docs](https://docs.algovoi.co.uk/receipt-verifier) — full documentation
-
 ## License
 
 Apache-2.0 © AlgoVoi
@@ -165,6 +157,18 @@ The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#
 
 ## Related
 
+<!-- related:begin -->
+- [`algovoi-webhook-verifier`](https://github.com/chopmob-cloud/algovoi-webhook-verifier): the webhook signature verifier, v1 HMAC and v2 HKDF/HMAC
+- [`algovoi-receipt-sentinel`](https://github.com/chopmob-cloud/algovoi-receipt-sentinel): the tenant-side receipt and webhook abuse monitor
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+<!-- related:end -->
+
 - [AlgoVoi substrate hub](https://chopmob-cloud.github.io/): the open JCS (RFC 8785) canonicalisation substrate for agentic payments
 - [Canonicalisation substrate docs](https://docs.algovoi.co.uk/canonicalisation-substrate)
 - [Agentic payment receipts](https://docs.algovoi.co.uk/agentic-payment-receipts): verifiable receipts across x402, AP2, A2A and MPP
+
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate) — receipt builder + JCS canonicalisation
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier) — audit bundle verifier
+- [Agent Trust Bench](https://agent-trust-bench.algovoi.co.uk/) — Phase 8 receipt/substrate-integrity profiles
+- [AlgoVoi platform](https://api.algovoi.co.uk) — live gateway
+- [Docs](https://docs.algovoi.co.uk/receipt-verifier) — full documentation
