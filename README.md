@@ -158,9 +158,16 @@ The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **compliance** category — [browse the compliance category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Acompliance).
+
 - [`algovoi-webhook-verifier`](https://github.com/chopmob-cloud/algovoi-webhook-verifier): the webhook signature verifier, v1 HMAC and v2 HKDF/HMAC
 - [`algovoi-receipt-sentinel`](https://github.com/chopmob-cloud/algovoi-receipt-sentinel): the tenant-side receipt and webhook abuse monitor
 - [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): Standalone reference verifier for AlgoVoi selective-disclosure audit bundles
+- [`algovoi-crest-joint-harness`](https://github.com/chopmob-cloud/algovoi-crest-joint-harness): AlgoVoi x Crest joint conformance harness (joint-harness-v0)
+- [`algovoi-evidence-readers`](https://github.com/chopmob-cloud/algovoi-evidence-readers): Two outside readers for Probity AI's evidence corpora
+- [`algovoi-probityai`](https://github.com/chopmob-cloud/algovoi-probityai): Offline verifier and byte-pinned conformance vectors for the refund and receipt binding case
+- [`algovoi-ube`](https://github.com/chopmob-cloud/algovoi-ube): Independent Apache-2.0 conformance harness for NTI-1, plus a Keystone coverage map
 <!-- related:end -->
 
 - [AlgoVoi substrate hub](https://chopmob-cloud.github.io/): the open JCS (RFC 8785) canonicalisation substrate for agentic payments
